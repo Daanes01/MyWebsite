@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daanes Nadarajah | Mechatronic Engineering Technology (Robotics)</title>
+  <meta name="description" content="Portfolio of Daanes Nadarajah, a Mechatronic Engineering Technology (Robotics) student at UMPSA interested in robotics, automation and machine learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Daanes Nadarajah</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#journal">Journal</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hero-role">Mechatronic Engineering Technology (Robotics) student, UMPSA</p>
+        <h1>Understand. Visualise. Engineer.</h1>
+        <p class="lead">Curious by nature. Ready to learn. Driven by engineering.</p>
+        <p>I explore robotics, automation, artificial intelligence and practical engineering solutions. I am currently a Service Engineer Intern in HVAC at Trane.</p>
+        <p class="actions"><a class="btn" href="#projects">See my projects</a> <a class="btn ghost" href="#contact">Get in touch</a></p>
+      </div>
+      <figure class="signal" aria-label="Animated vibration signal, inspired by my predictive maintenance experiment">
+        <svg viewBox="0 0 400 160" role="img" aria-hidden="true">
+          <line x1="0" y1="80" x2="400" y2="80" class="axis"/>
+          <path id="wave" d="" class="wave"/>
+        </svg>
+        <figcaption>Vibration signal from my predictive maintenance experiment idea (illustration)</figcaption>
+      </figure>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a final-stage student in the Bachelor of Mechatronic Engineering Technology (Robotics) with Honours at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), where I started in 2022.</p>
+      <p>I chose engineering because I like robots and enjoy understanding how systems work and how different components work together. I enjoy visualising a problem, because it makes the problem and its possible solutions easier to see. My favourite subject is Machine Learning, because it is interesting and fun.</p>
+      <h3>Beyond the classroom</h3>
+      <ul>
+        <li>Commissioned inspector in SUKSIS, a uniformed police-based cadet club</li>
+        <li>Sports, including participation in a 10 km running event</li>
+        <li>University engineering activities, ESP32 work, and robotics and Linux exposure</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <p class="note">Most of my skills are at fundamental level. I am learning through practical projects.</p>
+      <div class="grid">
+        <article class="card"><h3>Programming</h3><ul>
+          <li>Python <span class="tag">Fundamental</span></li>
+          <li>C++ <span class="tag">Basic exposure</span></li></ul></article>
+        <article class="card"><h3>Electronics</h3><ul>
+          <li>ESP32 microcontroller</li><li>Sensor integration</li><li>Basic circuit design</li><li>Fritzing</li></ul></article>
+        <article class="card"><h3>Robotics</h3><ul>
+          <li>ROS and Linux <span class="tag">Exposure</span></li>
+          <li>ROS2 and autonomous robotics <span class="tag">Learning</span></li></ul></article>
+        <article class="card"><h3>Machine learning</h3><ul>
+          <li>Academic and practical coursework</li>
+          <li>Interested in predictive maintenance</li>
+          <li>Computer vision <span class="tag">Learning</span></li></ul></article>
+        <article class="card"><h3>Industrial systems</h3><ul>
+          <li>Tracer TU <span class="tag">Learning</span></li>
+          <li>Building Management and Automation Systems</li>
+          <li>HVAC and chiller control systems</li></ul></article>
+        <article class="card"><h3>Software</h3><ul>
+          <li>Visual Studio Code</li><li>Blender <span class="tag">Exposure</span></li>
+          <li>Engineering data visualisation <span class="tag">Learning</span></li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid wide">
+        <article class="card">
+          <h3>Tamanu fruit semi-autonomous vehicle</h3>
+          <p class="meta">Capstone project, team of 4 &middot; Completed</p>
+          <p>A semi-autonomous vehicle designed to assist with collecting Tamanu fruit.</p>
+          <p><strong>My role:</strong> team leader, mechanical design, programming, sensor integration, circuit design, actuator selection, testing and trial runs.</p>
+          <p><strong>Built with:</strong> ESP32, two 12V tracked drive motors, L298N motor driver, ultrasonic sensors, buzzer, a 3D-printed storage concept and a spike roller concept.</p>
+          <p><strong>Challenge:</strong> making technical decisions and coordinating the parts under time pressure.</p>
+          <p><strong>Possible improvements:</strong> LiDAR, camera vision and machine learning.</p>
+        </article>
+        <article class="card">
+          <h3>Predictive maintenance experiment</h3>
+          <p class="meta">Experimental learning project &middot; In progress</p>
+          <p>An exploration of whether vibration data can show the condition of an electric motor.</p>
+          <p><strong>My role:</strong> sensor integration, vibration data collection and data analysis.</p>
+          <p><strong>Built with:</strong> a small motor with a propeller, ESP32 and an MPU6050 vibration sensor.</p>
+          <p><strong>Status:</strong> raw vibration data is collected and still needs cleaning. Collecting consistent data took a long time, and that was the main challenge. No results are claimed yet.</p>
+        </article>
+        <article class="card">
+          <h3>Engineering data visualisation</h3>
+          <p class="meta">Future idea</p>
+          <p>I want to explore how real equipment and real business operations generate data that supports monitoring and decisions, through sensor monitoring, data processing and dashboards.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Industrial experience</h2>
+      <article class="card">
+        <h3>Service Engineer Intern, HVAC department, Trane</h3>
+        <p class="meta">17 August 2026 to 16 August 2027</p>
+        <p>I observe and assist on HVAC service and project work, including exposure to data centre projects for big tech companies.</p>
+        <ul>
+          <li>HVAC fundamentals: chiller systems, Air Handling Units and Air Conditioning Units</li>
+          <li>Project engineering: equipment inspection, technical reporting, defect assessment, documentation and site coordination</li>
+          <li>Testing and commissioning: exposure to nitrogen leak testing, vacuum procedures and equipment inspections</li>
+          <li>Controls: Tracer TU, controller learning, control logic, and Building Management and Automation Systems</li>
+          <li>Professional practice: risk assessments, defect trackers, maintenance practices and industrial safety</li>
+        </ul>
+        <p class="note">Descriptions are general. No confidential company or customer information is shown on this site.</p>
+      </article>
+    </section>
+
+    <section id="journal">
+      <h2>Engineering journal</h2>
+      <p class="empty">No entries yet. Technical notes, experiments and tutorials will be added here as I learn.</p>
+    </section>
+
+    <section id="goals">
+      <h2>Future goals</h2>
+      <p>My direction is still open. I am most interested in robotics, industrial automation, artificial intelligence and machine learning, predictive maintenance, computer vision, control systems and engineering research and development.</p>
+      <p>I want to build professional-level expertise in one technical field, grow into a senior engineer, and later consider professional recognition such as Ir. or Ts. where I am eligible. I would like to contribute to Malaysia's growing engineering and technology industry, and I am open to international opportunities.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am happy to hear from engineers, recruiters and fellow students.</p>
+      <ul class="contact">
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/YOUR-USERNAME">linkedin.com/in/YOUR-USERNAME</a></li>
+        <li>Email: <a href="mailto:YOUR.EMAIL@example.com">YOUR.EMAIL@example.com</a></li>
+        <li>GitHub: <a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a></li>
+      </ul>
+      <!-- Resume: add a link here only after making a public copy without phone number or home address.
+      <p><a class="btn" href="assets/Daanes-Nadarajah-Resume.pdf" download>Download resume (PDF)</a></p> -->
+    </section>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> Daanes Nadarajah</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
